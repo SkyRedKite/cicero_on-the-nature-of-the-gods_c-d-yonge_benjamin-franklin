@@ -26,6 +26,31 @@ p span.i2{
 	text-indent: -1em;
 }
 
+p span.i4{
+	padding-left: 5em;
+	text-indent: -1em;
+}
+
+p span.i6{
+	padding-left: 7em;
+	text-indent: -1em;
+}
+
+p span.i8{
+	padding-left: 9em;
+	text-indent: -1em;
+}
+
+p span.i10{
+	padding-left: 11em;
+	text-indent: -1em;
+}
+
+p span.i12{
+	padding-left: 13em;
+	text-indent: -1em;
+}
+
 abbr[epub|type~="se:era"]{
 	font-variant: all-small-caps;
 }
